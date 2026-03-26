@@ -1,0 +1,182 @@
+{
+  "vehicle": {
+    "model": "VW T5 California",
+    "vin": "WV2ZZZ7HZDH121384"
+  },
+  "marketplace": {
+    "baseUrl": "https://www.marktplaats.nl",
+    "browserChannel": "chrome",
+    "headless": true,
+    "maxResults": 15
+  },
+  "profiles": [
+    {
+      "id": "bike-rack",
+      "label": "Fietsendrager",
+      "categoryPath": "/l/auto-diversen/fietsendragers/",
+      "queries": [
+        "vw t5 fietsendrager",
+        "california fietsendrager",
+        "fiamma t5 fietsendrager",
+        "t5 fietsendrager 2 fietsen",
+        "vw t5 trekhaak fietsendrager"
+      ],
+      "maxPriceEur": 600,
+      "mustIncludeAny": [
+        "vw t5",
+        "transporter t5",
+        "t5"
+      ],
+      "mustNotContain": [
+        "t4",
+        "t6.1 only"
+      ],
+      "preferredTerms": [
+        "2 fietsen",
+        "fiamma",
+        "thule",
+        "origineel vw",
+        "achterklep",
+        "fietsdrager",
+        "fietsendrager"
+      ],
+      "blockedTerms": [
+        "t4",
+        "t6",
+        "t6.1",
+        "t6 only",
+        "t6.1 only",
+        "dakdrager",
+        "roof rack",
+        "caravan",
+        "poedercoaten",
+        "coaten",
+        "spuiten",
+        "voet",
+        "onderdeel",
+        "beugel",
+        "adapter",
+        "kit",
+        "logo",
+        "sticker"
+      ],
+      "requiredTermsAny": [
+        "fietsdrager",
+        "fietsendrager",
+        "fietsenrek",
+        "carry-bike",
+        "carry bike"
+      ],
+      "serviceTerms": [
+        "poedercoaten",
+        "coaten",
+        "spuiten",
+        "montage",
+        "reparatie"
+      ],
+      "partTerms": [
+        "voet",
+        "onderdeel",
+        "beugel",
+        "adapter",
+        "kit",
+        "slot",
+        "knop",
+        "rail",
+        "goot"
+      ],
+      "wrongGenerationTerms": [
+        "t4",
+        "t6",
+        "t6.1"
+      ],
+      "negativeCompatibilityTerms": [
+        "niet geschikt voor de t5",
+        "niet geschikt voor t5",
+        "alleen t6",
+        "alleen t6.1",
+        "t6 only",
+        "t6.1 only"
+      ],
+      "requireT5": true,
+      "excludeIfService": true,
+      "excludeIfPart": true,
+      "requiredMountType": "achterklep",
+      "targetBikeCount": 2,
+      "minimumScore": 60
+    },
+    {
+      "id": "bike-rack-towbar",
+      "label": "Fietsendrager trekhaak",
+      "categoryPath": "/l/auto-diversen/fietsendragers/",
+      "queries": [
+        "vw t5 trekhaak fietsendrager 2 fietsen",
+        "trekhaak fietsendrager california",
+        "thule trekhaak fietsendrager t5"
+      ],
+      "maxPriceEur": 600,
+      "mustIncludeAny": [
+        "vw t5",
+        "transporter t5",
+        "t5"
+      ],
+      "mustNotContain": [
+        "t4",
+        "t6.1 only"
+      ],
+      "preferredTerms": [
+        "2 fietsen",
+        "trekhaak",
+        "thule",
+        "kantelbaar"
+      ],
+      "blockedTerms": [
+        "t4",
+        "t6",
+        "t6.1",
+        "dakdrager",
+        "achterklep",
+        "poedercoaten",
+        "voet",
+        "adapter"
+      ],
+      "requiredTermsAny": [
+        "fietsdrager",
+        "fietsendrager",
+        "trekhaak"
+      ],
+      "serviceTerms": [
+        "poedercoaten",
+        "coaten",
+        "spuiten",
+        "montage"
+      ],
+      "partTerms": [
+        "voet",
+        "onderdeel",
+        "beugel",
+        "adapter",
+        "kit"
+      ],
+      "wrongGenerationTerms": [
+        "t4",
+        "t6",
+        "t6.1"
+      ],
+      "negativeCompatibilityTerms": [
+        "niet geschikt voor de t5",
+        "niet geschikt voor t5",
+        "alleen t6",
+        "alleen t6.1",
+        "t6 only",
+        "t6.1 only"
+      ],
+      "requireT5": true,
+      "excludeIfService": true,
+      "excludeIfPart": true,
+      "requiredMountType": "trekhaak",
+      "targetBikeCount": 2,
+      "minimumScore": 60
+    }
+  ]
+}

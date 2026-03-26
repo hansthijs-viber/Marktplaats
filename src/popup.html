@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deal Scout</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup-body">
+    <main class="panel">
+      <section class="hero">
+        <p class="eyebrow">Marktplaats Deal Scout</p>
+        <h1>VW T5 Scout</h1>
+        <p id="listingTitle" class="subtitle">De scout zoekt interessante Marktplaats-aanbiedingen die passen bij je VW T5 California.</p>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Scout-agent</h2>
+          <button id="runScoutButton" class="primary-button" type="button">Run scout</button>
+        </div>
+        <p id="scoutStatus" class="muted">Nog geen scout-run uitgevoerd.</p>
+      </section>
+
+      <section class="score-grid">
+        <article class="score-card">
+          <span class="label">Beste score</span>
+          <strong id="scoreValue">--</strong>
+          <span id="recommendationLabel" class="pill neutral">Nog geen shortlist</span>
+        </article>
+        <article class="score-card">
+          <span class="label">Beste prijs</span>
+          <strong id="priceValue">--</strong>
+          <span id="sellerValue" class="muted">Nog geen kandidaat</span>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>Waarom deze score</h2>
+        <ul id="reasonsList" class="reason-list"></ul>
+      </section>
+
+      <section id="listingAnalysisSection" class="section">
+        <div class="section-heading">
+          <h2>Conceptbericht</h2>
+          <button id="copyButton" class="secondary-button" type="button">Kopieer</button>
+        </div>
+        <textarea id="messageDraft" class="message-box" readonly></textarea>
+      </section>
+
+      <section id="alternativesSection" class="section hidden">
+        <div class="section-heading">
+          <h2>Beste alternatieven</h2>
+          <span id="resultsCount" class="muted"></span>
+        </div>
+        <div id="alternativesList" class="alternatives-list"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>Zoeken op Marktplaats</h2>
+          <button id="openSearchButton" class="secondary-button" type="button">Open zoekopdracht</button>
+        </div>
+        <p id="searchSummary" class="muted">Zoekconfiguratie laden...</p>
+      </section>
+
+      <section class="section compact">
+        <a class="link-button" href="options.html" target="_blank" rel="noreferrer">Open instellingen</a>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

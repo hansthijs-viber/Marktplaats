@@ -1,0 +1,15 @@
+{
+  "name": "marktplaats-scout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Playwright-based scout for recurring Marktplaats searches for VW T5 California accessories.",
+  "type": "commonjs",
+  "scripts": {
+    "scout": "node scripts/run-scout.js",
+    "scout:headed": "HEADLESS=false node scripts/run-scout.js",
+    "ui": "node scripts/serve-ui.js"
+  },
+  "dependencies": {
+    "playwright": "^1.54.1"
+  }
+}

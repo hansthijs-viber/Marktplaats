@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deal Scout Instellingen</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="options-body">
+    <main class="settings-layout">
+      <section class="hero">
+        <p class="eyebrow">Instellingen</p>
+        <h1>VW T5 California-profiel</h1>
+        <p class="subtitle">Stel in hoe de extensie fietsendrager-advertenties beoordeelt en conceptberichten opstelt.</p>
+      </section>
+
+      <form id="settingsForm" class="settings-form">
+        <section class="settings-card">
+          <h2>Voertuig</h2>
+          <label>
+            Model
+            <input id="vehicleModel" name="vehicleModel" type="text">
+          </label>
+          <label>
+            VIN
+            <input id="vehicleVin" name="vehicleVin" type="text">
+          </label>
+          <label>
+            Notities
+            <textarea id="vehicleNotes" name="vehicleNotes" rows="3"></textarea>
+          </label>
+        </section>
+
+        <section class="settings-card">
+          <h2>Onderhandeling</h2>
+          <label>
+            Max budget (EUR)
+            <input id="maxBudgetEur" name="maxBudgetEur" type="number" min="0" step="5">
+          </label>
+          <label>
+            Gewenste korting (%)
+            <input id="targetDiscountPercent" name="targetDiscountPercent" type="number" min="0" max="40">
+          </label>
+          <label class="checkbox-row">
+            <input id="alwaysMentionCashPickup" name="alwaysMentionCashPickup" type="checkbox">
+            Vermeld snel ophalen en direct betalen in conceptberichten
+          </label>
+        </section>
+
+        <section class="settings-card">
+          <h2>Wenslijst: fietsendrager</h2>
+          <label class="checkbox-row">
+            <input id="bikeRackEnabled" name="bikeRackEnabled" type="checkbox">
+            Beoordeling voor fietsendragers inschakelen
+          </label>
+          <label>
+            Primaire zoektermen
+            <textarea id="primarySearchTerms" name="primarySearchTerms" rows="2"></textarea>
+          </label>
+          <label>
+            Secundaire zoektermen
+            <textarea id="secondarySearchTerms" name="secondarySearchTerms" rows="2"></textarea>
+          </label>
+          <label>
+            Zoekwoorden
+            <textarea id="searchTerms" name="searchTerms" rows="3"></textarea>
+          </label>
+          <label>
+            Compatibiliteitssignalen
+            <textarea id="mustIncludeAny" name="mustIncludeAny" rows="3"></textarea>
+          </label>
+          <label>
+            Gewenste termen
+            <textarea id="preferredTerms" name="preferredTerms" rows="3"></textarea>
+          </label>
+          <label>
+            Blokkerende termen
+            <textarea id="blockedTerms" name="blockedTerms" rows="3"></textarea>
+          </label>
+          <label>
+            Maximale prijs voor dit item (EUR)
+            <input id="bikeRackMaxPrice" name="bikeRackMaxPrice" type="number" min="0" step="5">
+          </label>
+        </section>
+
+        <div class="actions">
+          <button class="primary-button" type="submit">Instellingen opslaan</button>
+          <span id="saveStatus" class="muted"></span>
+        </div>
+      </form>
+    </main>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

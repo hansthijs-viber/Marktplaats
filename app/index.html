@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marktplaats Scout UI</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Marktplaats Scout</p>
+        <h1>VW T5 California shortlist</h1>
+        <p id="summaryLine" class="subtitle">Resultaten laden...</p>
+      </section>
+
+      <section class="toolbar">
+        <div class="toolbar-block">
+          <label for="statusFilter">Status</label>
+          <select id="statusFilter">
+            <option value="all">Alles</option>
+            <option value="undecided">Nog te beoordelen</option>
+            <option value="saved">Bewaard</option>
+            <option value="rejected">Afgewezen</option>
+          </select>
+        </div>
+        <div class="toolbar-block">
+          <label for="mountFilter">Montagetype</label>
+          <select id="mountFilter">
+            <option value="all">Alles</option>
+            <option value="achterklep">Achterklep</option>
+            <option value="trekhaak">Trekhaak</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <div id="list" class="list-panel"></div>
+        <aside id="detail" class="detail-panel">
+          <p class="muted">Kies een advertentie om de details te bekijken.</p>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
